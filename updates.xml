@@ -3,7 +3,7 @@
   <app appid='ibmjgndjfocjphbkeegoibcbpdmcolol'>
     <updatecheck
       status='ok'
-      codebase='https://raw.githubusercontent.com/beregok/k12-silence/main/1k12-minute-of-silence.crx'
+      codebase='https://raw.githubusercontent.com/beregok/k12-silence/main/k12-minute-of-silence.crx'
       version='1.1.1'
       prodversionmin='110.0.0.0' 
 	  hash_sha256='6beb69203636863013a9f50760c069d5477e464016a954e841437f6990a3f827' />
