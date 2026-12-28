@@ -1,11 +1,11 @@
 <?xml version='1.0' encoding='UTF-8'?>
 <gupdate xmlns='http://www.google.com/update2/response' protocol='2.0'>
-  <app appid='nepioockkbeamkliholnbjhgjkoihepo'>
+  <app appid='ibmjgndjfocjphbkeegoibcbpdmcolol'>
     <updatecheck
       status='ok'
-      codebase='https://raw.githubusercontent.com/beregok/k12-minute-of-silence/main/1.1.0.crx'
-      version='1.1.0'
-      prodversionmin='110.0.0.0'
-      hash_sha256='22ccdf70c5cb95ab3befcf25e01afea59d726327eb99d9568be957eb352812bb' />
+      codebase='https://raw.githubusercontent.com/beregok/k12-silence/main/1k12-minute-of-silence.crx'
+      version='1.1.1'
+      prodversionmin='110.0.0.0' 
+	  hash_sha256='6beb69203636863013a9f50760c069d5477e464016a954e841437f6990a3f827' />
   </app>
 </gupdate>
