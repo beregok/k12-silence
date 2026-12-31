@@ -4,8 +4,8 @@
     <updatecheck
       status='ok'
       codebase='https://raw.githubusercontent.com/beregok/k12-silence/main/k12-minute-of-silence.crx'
-      version='1.1.0'
+      version='2.1.0'
       prodversionmin='110.0.0.0'
-      hash_sha256='beebb2b3e709c809a79750ebd5ca9d6e49f9b30ed2747c538b71e4f5de2fd22e' />
+      hash_sha256='431fb1f6f9ffd78de2db60451a9257fcb6e2b6fad2c2353fa1c400a5f3f9ddc8' />
   </app>
 </gupdate>
